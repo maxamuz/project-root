@@ -1,0 +1,21 @@
+{
+  "name": "webpack-modules-hw",
+  "version": "1.0.0",
+  "description": "Домашнее задание по модулям",
+  "main": "index.js",
+  "scripts": {
+    "build": "webpack --mode=production",
+    "dev": "webpack serve --mode=development",
+    "start": "webpack serve --open --mode=development",
+    "serve": "npm run build && npx http-server dist"
+  },
+  "devDependencies": {
+    "webpack": "^5.88.0",
+    "webpack-cli": "^5.1.0",
+    "webpack-dev-server": "^4.15.0",
+    "html-webpack-plugin": "^5.5.0",
+    "mini-css-extract-plugin": "^2.7.0",
+    "css-loader": "^6.8.0",
+    "style-loader": "^3.3.0"
+  }
+}
